@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+/patch-data.zip
+/capture/
+/resources/
+*.pml
+*.exe
+*.dll
+*.ipk
+*.loc8
