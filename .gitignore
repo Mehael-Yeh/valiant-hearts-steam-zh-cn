@@ -1,6 +1,6 @@
 __pycache__/
 *.py[cod]
-/patch-data.zip
+/dist/
 /capture/
 /resources/
 *.pml
